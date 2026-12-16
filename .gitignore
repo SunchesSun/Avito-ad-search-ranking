@@ -1,0 +1,38 @@
+# Данные курса, кэши признаков, модели и ответы
+/data/
+/artifacts/*
+!/artifacts/models/
+/artifacts/models/*
+!/artifacts/models/ranking/
+/artifacts/models/ranking/*
+!/artifacts/submissions/
+/artifacts/submissions/*
+*-top10.txt
+*.cbm
+*.pt
+*.safetensors
+*.parquet
+*.npz
+!/artifacts/models/ranking/catboost.cbm
+!/artifacts/models/ranking/rankset.pt
+!/artifacts/submissions/ranking.csv
+!/artifacts/submissions/ranking-top10.txt
+catboost_info/
+
+# Окружения и локальные настройки
+.venv*/
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Рабочие заметки
+/dataset_*.txt
+/experiments/
