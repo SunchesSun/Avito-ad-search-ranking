@@ -59,4 +59,4 @@ bash run.sh predict
 
 - [prepare.py](scripts/prepare.py) — чтение данных и текстовые векторы; [features.py](scripts/features.py), [language.py](scripts/language.py), [market.py](scripts/market.py) и [ranking.py](scripts/ranking.py) — подготовка признаков и метрика.
 - [rankset.py](scripts/rankset.py) — архитектура и обучение нейросети; [train.py](scripts/train.py) — обучение и валидация модели.
-- [predict.py](scripts/predict.py) — прогноз и проверка ответа; [pack_submission.py](scripts/pack_submission.py) — упаковка для Stepik.
+- [predict.py](scripts/predict.py) — прогноз и проверка ответа; [pack_submission.py](scripts/pack_submission.py) — упаковка
